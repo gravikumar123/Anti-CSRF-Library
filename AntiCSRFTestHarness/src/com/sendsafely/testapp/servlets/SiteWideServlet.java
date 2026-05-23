@@ -35,7 +35,7 @@ public class SiteWideServlet extends HttpServlet {
        
     public SiteWideServlet() {
         super();
-        // TODO Auto-generated constructor stub
+        LOG.info("Running SiteWideServlet Constructor");
     }
 
 	protected void doGet(HttpServletRequest request, HttpServletResponse response) throws ServletException, IOException 

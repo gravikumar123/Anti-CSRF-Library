@@ -37,7 +37,7 @@ public class OneTimeUseServlet extends HttpServlet {
      */
     public OneTimeUseServlet() {
         super();
-        // TODO Auto-generated constructor stub
+        LOG.info("Running OneTimeUseServlet Constructor");
     }
 
 	/**
